@@ -1,4 +1,14 @@
-## Hi there 👋
+👋 Hi, I'm Anastasia
+
+Frontend engineer focused on performance, memory leaks, and clean architecture.
+
+- **Currently:** Building internal AI‑assisted tools for a large US enterprise
+- **Previously:** American Eagle — performance optimization, memory leak hunting, microfrontend POC
+- **Stack:** React, TypeScript, NX, Ember, GraphQL
+- **Interests:** Microfrontends, performance profiling, scalable systems
+- **Achievements:** Speaker at GDG Russia · GitHub Actions Certified
+
+Always open to collaboration and good conversations.
 
 <!--
 **anbykova/anbykova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
